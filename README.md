@@ -64,4 +64,4 @@ You don't need to compile anything from scratch! You can flash the ready-to-use 
 
 ## 💡 Credits
 - **Design & Development:** Michael (PRAXAGORAS)
-- **Firmware Engine & Board Preset:** Built with [LCD Wizard](https://lcdwizard.com) (with special thanks to Ben for adding full support for the Waveshare `CH32V003` I/O expander, `CST3530` V2 touch controller, and `OV5640` register controls).
+- **Firmware Engine & Board Preset:** Built with [LCD Wizard](https://lcdwizard.com) (with special thanks to Admin for adding full support for the Waveshare `CH32V003` I/O expander, `CST3530` V2 touch controller, and `OV5640` register controls).
