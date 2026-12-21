@@ -56,7 +56,7 @@ Created by **Michael (PRAXAGORAS)** using **LCD Wizard Pro** (with full hardware
 You don't need to compile anything from scratch! You can flash the ready-to-use merged `.bin` file directly:
 
 1. Download the `.bin` release from the **Releases** section (or use the repository binary).
-2. Open **[SerialWizard](https://lcdwizard.com)** (or Espressif Flash Download Tool / `esptool.py`).
+2. Open **[SerialWizard](https://lcdwizard.com/serialwizard)** (or Espressif Flash Download Tool / `esptool.py`).
 3. Select your ESP32-S3 COM port and flash the merged binary at address **`0x0`** (`0x00`).
 4. Once booted, scan the QR code on the screen (or connect to the **`LCD-Setup`** Wi-Fi network and visit `http://192.168.4.1`) to enter your Wi-Fi credentials and OpenWeather API key.
 
